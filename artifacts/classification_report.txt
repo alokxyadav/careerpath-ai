@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+  foundation      0.798     0.790     0.794       195
+  developing      0.650     0.684     0.667       231
+    advanced      0.780     0.736     0.757       174
+
+    accuracy                          0.733       600
+   macro avg      0.743     0.736     0.739       600
+weighted avg      0.736     0.733     0.734       600

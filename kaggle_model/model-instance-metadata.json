@@ -1,0 +1,9 @@
+{
+  "ownerSlug": "INSERT_YOUR_KAGGLE_USERNAME",
+  "modelSlug": "careerpath-ai-learning-stage",
+  "instanceSlug": "default",
+  "framework": "scikitLearn",
+  "overview": "Pickled scikit-learn pipeline (joblib).",
+  "usage": "See README.md and inference.py.",
+  "licenseName": "MIT"
+}
