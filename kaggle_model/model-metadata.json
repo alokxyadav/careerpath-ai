@@ -1,0 +1,10 @@
+{
+  "ownerSlug": "INSERT_YOUR_KAGGLE_USERNAME",
+  "title": "CareerPath AI Learning-Stage Classifier",
+  "slug": "careerpath-ai-learning-stage",
+  "subtitle": "Educational skill-level classifier trained on synthetic data (scikit-learn)",
+  "isPrivate": false,
+  "description": "Educational prototype. Synthetic training data; not an employment predictor. See README.",
+  "publishTime": "",
+  "provenanceSources": "https://github.com/alokxyadav/careerpath-ai"
+}
